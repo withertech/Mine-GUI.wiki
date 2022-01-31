@@ -63,11 +63,3 @@ dependencies {
     implementation fg.deobf("com.withertech:mine_gui-forge:1.0.0")
 }
 ```
-
-
-
-<script type="text/javascript">
-// JavaScript example
-
-document.getElementById("demo").innerHTML = "Hello JavaScript!";
-</script>
