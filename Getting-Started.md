@@ -1,5 +1,3 @@
-
-
 # Adding to Gradle
 
 Mine GUI is built on Architectury, so it was designed to be used in architectury mods.
