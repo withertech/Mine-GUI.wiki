@@ -15,19 +15,19 @@ allprojects {
 add this to your forge build.gradle
 ```gradle
 dependencies {
-    modImplementation "com.withertech:mine_gui-forge:1.0.0"
+    modImplementation "com.withertech:mine_gui-forge:1.0.3"
 }
 ```
 add this to your fabric build.gradle
 ```gradle
 dependencies {
-    modImplementation "com.withertech:mine_gui-fabric:1.0.0"
+    modImplementation "com.withertech:mine_gui-fabric:1.0.3"
 }
 ```
 add this to your common build.gradle
 ```gradle
 dependencies {
-    modImplementation "com.withertech:mine_gui:1.0.0"
+    modImplementation "com.withertech:mine_gui:1.0.3"
 }
 ```
 ## For Fabric Only Mods
@@ -38,7 +38,7 @@ repositories {
     maven { url "https://maven.withertech.com/repository/withertech/" }
 }
 dependencies {
-    modImplementation "com.withertech:mine_gui-fabric:1.0.0"
+    modImplementation "com.withertech:mine_gui-fabric:1.0.3"
 }
 ```
 ## For Forge Only Mods
@@ -49,6 +49,6 @@ repositories {
     maven { url "https://maven.withertech.com/repository/withertech/" }
 }
 dependencies {
-    implementation fg.deobf("com.withertech:mine_gui-forge:1.0.0")
+    implementation fg.deobf("com.withertech:mine_gui-forge:1.0.3")
 }
 ```
